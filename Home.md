@@ -25,7 +25,7 @@ It includes modules for defining environments, robot agents, artifacts, and util
 
 ## Core Components
 
-### [Environment](Environment)
+### [Environment](Environments)
 The `Environment` module defines the simulation environment where robot agents operate.
 It supports different types of environments (e.g., exploration, target-point, mine-clearing) and handles rendering, agent interactions, and communication modes.
 
@@ -35,7 +35,7 @@ It supports different types of environments (e.g., exploration, target-point, mi
 - Communication modes: "blackboard" (centralized) and "limited" (decentralized).
 - Environment types: `TargetPointEnvironment`, `ExplorationEnvironment`, `MineClearingEnvironment`, and `WasteCleaningEnvironment`.
 
-📄 **[View Environment Documentation](Environment)**
+📄 **[View Environment Documentation](Environments)**
 
 ---
 
