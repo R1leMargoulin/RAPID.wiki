@@ -89,6 +89,7 @@ Create a Python script to initialize your environment, add agents, and run the s
    ```python
    from Environment import Environment
    from Agents import Ground
+   import random
 
    NB_GROUND_AGENTS = 3 #nb of agents
 
